@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MassaStudios - Biomedical Visualization & Art</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>MassaStudios</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#science" class="nav-link">Science Visualization</a></li>
+                <li><a href="#art" class="nav-link">Other Art</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>MassaStudios</h2>
+            <p>Exploring the intersection of science, art, and visualization</p>
+            <p class="hero-subtitle">Biomedical Illustrations & Creative Visualizations</p>
+            <a href="#science" class="cta-button">Explore My Work</a>
+        </div>
+    </section>
+
+    <!-- Science Visualization Section -->
+    <section id="science" class="portfolio-section">
+        <div class="section-container">
+            <h2>Science Visualization</h2>
+            <p class="section-description">Detailed biomedical illustrations and scientific visualizations</p>
+            <div class="gallery" id="scienceGallery">
+                <!-- Gallery items populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Art Section -->
+    <section id="art" class="portfolio-section alt-bg">
+        <div class="section-container">
+            <h2>Other Art</h2>
+            <p class="section-description">Experimental and creative artistic pieces</p>
+            <div class="gallery" id="artGallery">
+                <!-- Gallery items populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <h2>About MassaStudios</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Welcome to MassaStudios</h3>
+                    <p>I'm a passionate biomedical visualizer and artist dedicated to creating stunning, scientifically accurate illustrations that bridge the gap between complex biological concepts and visual storytelling.</p>
+                    <p>With expertise in both scientific precision and artistic expression, my work brings life to the microscopic world and transforms data into compelling visual narratives.</p>
+                    <p>Each piece is crafted with meticulous attention to detail, combining rigorous scientific knowledge with creative artistic vision.</p>
+                    
+                    <h4>Contact Information</h4>
+                    <ul class="contact-list">
+                        <li><strong>Email:</strong> <a href="mailto:contact@massastudios.com">contact@massastudios.com</a></li>
+                        <li><strong>Portfolio:</strong> MassaStudios</li>
+                        <li><strong>Focus:</strong> Biomedical Visualization & Scientific Art</li>
+                    </ul>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>20+</h3>
+                        <p>Portfolio Pieces</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100%</h3>
+                        <p>Original Work</p>
+                    </div>
+                    <div class="stat">
+                        <h3>∞</h3>
+                        <p>Creative Vision</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 MassaStudios. All rights reserved.</p>
+    </footer>
+
+    <!-- Modal for detailed view -->
+    <div id="modal" class="modal">
+        <span class="modal-close">&times;</span>
+        <div class="modal-content">
+            <img id="modalImage" src="" alt="">
+            <div class="modal-info">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
